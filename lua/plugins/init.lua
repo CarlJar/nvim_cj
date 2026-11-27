@@ -70,33 +70,6 @@ return {
   {
     "stevearc/conform.nvim",
     event = { "BufWritePre" },
-    opts = {
-      formatters_by_ft = {
-        python = { "ruff_format" },
-      },
-
-      format_on_save = {
-        timeout_ms = 500,
-        lsp_fallback = true,
-      },
-    },
-
-    config = function(_, opts)
-      require("conform").setup(opts)
-
-      vim.keymap.set("n", "<leader>f", function()
-        require("conform").format({
-          async = true,
-          lsp_fallback = true,
-        })
-      end, {
-        desc = "Datei formatieren",
-      })
-    end,
-  },
-  {
-    "stevearc/conform.nvim",
-    event = { "BufWritePre" },
     cmd = { "ConformInfo" },
     opts = {
       formatters_by_ft = {

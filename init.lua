@@ -49,7 +49,6 @@ end, {
   desc = "Rechtschreibprüfung umschalten",
 })
 
-vim.cmd.colorscheme("catppuccin")
 
 local lazypath = vim.fn.stdpath("data") .. "/lazy/lazy.nvim"
 
@@ -71,5 +70,6 @@ require("lazy").setup("plugins", {
     enabled = false,
   },
 })
+vim.cmd.colorscheme("catppuccin")
 
 vim.lsp.enable("pyright")
